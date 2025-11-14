@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Multi-Tool Dashboard",
+  "description": "A versatile web app with file conversion, compression, PDF tools, and AI-powered content generation. Upload files, select a tool, and get instant results in a modern, responsive dashboard.",
+  "requestFramePermissions": []
+}
