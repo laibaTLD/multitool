@@ -59,16 +59,16 @@ const FileUpload: React.FC<FileUploadProps> = ({ onFilesSelected, acceptedFileTy
         onDragLeave={handleDragLeave}
         onDragOver={handleDragOver}
         onDrop={handleDrop}
-        className={`flex justify-center w-full h-48 px-4 transition bg-gray-800 border-2 ${
-          isDragging ? 'border-purple-400' : 'border-gray-600'
-        } border-dashed rounded-md appearance-none cursor-pointer hover:border-gray-500 focus:outline-none`}
+        className={`flex justify-center w-full h-32 px-4 transition bg-vscode-sidebar border-2 ${
+          isDragging ? 'border-vscode-accent' : 'border-vscode-border'
+        } border-dashed rounded-md appearance-none cursor-pointer hover:border-vscode-accent/70 focus:outline-none`}
       >
-        <span className="flex flex-col items-center justify-center space-y-2 text-gray-400">
-          <UploadCloudIcon className="w-12 h-12" />
-          <span className="font-medium">
-            Drag & drop files or <span className="text-purple-400 underline">browse</span>
+        <span className="flex flex-col items-center justify-center space-y-2 text-vscode-text">
+          <UploadCloudIcon className="w-10 h-10" />
+          <span className="font-medium text-xs">
+            Drag & drop files or <span className="text-vscode-accent underline">browse</span>
           </span>
-          <span className="text-sm">Accepted formats: {acceptedFileTypes.split(',').join(', ')}</span>
+          <span className="text-2xs">Accepted formats: {acceptedFileTypes.split(',').join(', ')}</span>
         </span>
         <input
           type="file"
@@ -81,13 +81,13 @@ const FileUpload: React.FC<FileUploadProps> = ({ onFilesSelected, acceptedFileTy
       </label>
       {files.length > 0 && (
         <div className="mt-4">
-          <h3 className="font-semibold text-gray-300">Selected files:</h3>
+          <h3 className="font-semibold text-vscode-text text-xs">Selected files:</h3>
           <ul className="mt-2 space-y-2">
             {files.map((file, index) => (
-              <li key={index} className="flex justify-between items-center p-2 bg-gray-700 rounded-md">
-                <span className="text-sm text-gray-200 truncate">{file.name}</span>
-                <button onClick={() => removeFile(index)} className="text-gray-400 hover:text-white">
-                  <XCircleIcon className="w-5 h-5" />
+              <li key={index} className="flex justify-between items-center p-2 bg-vscode-sidebar rounded-md">
+                <span className="text-xs text-vscode-text truncate">{file.name}</span>
+                <button onClick={() => removeFile(index)} className="text-vscode-text/70 hover:text-vscode-text">
+                  <XCircleIcon className="w-4 h-4" />
                 </button>
               </li>
             ))}

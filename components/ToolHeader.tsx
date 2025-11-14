@@ -8,9 +8,9 @@ interface ToolHeaderProps {
 
 const ToolHeader: React.FC<ToolHeaderProps> = ({ title, description }) => {
   return (
-    <div className="mb-8">
-      <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">{title}</h1>
-      <p className="text-gray-400 text-md">{description}</p>
+    <div className="mb-6">
+      <h1 className="text-base font-bold text-vscode-text mb-1">{title}</h1>
+      <p className="text-vscode-text text-sm">{description}</p>
     </div>
   );
 };
